@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<meta charset="UTF-8">
+<head>
+
+
+</head>
+
+
+<!-- inline-->
+<body>
+<p onClick="alert('Voce clicou no parágrafo');"> clique aqui </p>
+
+<form action="action/action_page.php">
+    <p>Diga seu nome e sobrenome</p>
+  <label for="fname">first name</label><br> <!-- o atributo for do label tem que ser igual ao id do input -->
+<input type="text" id="fname" name="fname"><br> <!-- o atributo name é usado para identificar os dados do formulário quando ele for enviado -->
+  <label for="lname">Last name</label><br>
+  <input type="text" id="lname" name="lname">
+  <br><br>
+  <input type="submit" value="enviar">
+</form>
+
+<form>
+    <P> Check your favorite language: </P>
+<input type="radio" id="html" name="fav_language" value="HTML"> <!-- vira um botão de opção -->
+ <label for="html">HTML</label><br>
+ <input type="radio" id="css" name="fav_language" value="CSS"> <!-- o atribulo name define o grupo de opções -->
+ <label for="css">CSS</label><br>
+ <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+ <label for="javascript">JavaScript</label><br>
+</form>
+
+<form>
+<p>Qual veiculo tens?</p>
+<input type="checkbox" id="veiculos1" name="veiculos1" value="bike"> <!-- vira uma caixa de seleção -->
+<label for="veiculos1">Tenho uma bicicleta</label><br>
+<input type="checkbox" id="veiculos2" name="veiculos2" value="carro">
+<label for="veiculos2">Tenho um carro</label><br>
+<input type="checkbox" id="veiculos3" name="veiculos3" value="barco">
+<label for="veiculos3">Tenho um barco</label>
+</form>
+
+
+</body>
+
+</html>
